@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agarwal Palace — Premium Hotel near Taj Mahal, Agra</title>
+    <meta
+      name="description"
+      content="Agarwal Palace — premium, comfortable stay near the Taj Mahal. Rooms, suites, gallery, amenities and quick booking via WhatsApp."
+    />
+    <link rel="canonical" href="https://your-domain.example/" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Agarwal Palace — Premium Hotel near Taj Mahal, Agra" />
+    <meta property="og:description" content="Comfortable stays, family rooms, suites and easy booking near Agra Cantt. Check availability and book via WhatsApp." />
+    <meta property="og:image" content="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290816.jpg?k=5f812e1551354d56f7f00d9b825e05404e43bdaf287d8a20b81bcfc3f5b66d58" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="JAVASCRIPT/style.css" />
+
+    <!-- JSON-LD Hotel schema: replace `url`, `streetAddress`, `postalCode`, and precise coordinates with your real data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Agarwal Palace",
+        "description": "Comfortable stays near the Taj Mahal with rooms, suites, and easy booking via WhatsApp.",
+        "image": [
+          "https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290816.jpg?k=5f812e1551354d56f7f00d9b825e05404e43bdaf287d8a20b81bcfc3f5b66d58",
+          "https://cf.bstatic.com/xdata/images/hotel/max1024x768/681960371.jpg?k=d3fa8355766e09f0c52223c42b9318546e990919f454239c619d0187cbfcecba"
+        ],
+        "telephone": "+919548490154",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Agra Cantt",
+          "addressLocality": "Agra",
+          "addressRegion": "Uttar Pradesh",
+          "postalCode": "282001",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 27.1767,
+          "longitude": 78.0081
+        },
+        "url": "https://your-domain.example/",
+        "priceRange": "₹800 - ₹2200"
+      }
+    </script>
+        height: 180px;
+        object-fit: cover;
+        border-radius: 12px;
+        transform: scale(0.95);
+        opacity: 0;
+        transition: 0.5s;
+      }
+      .gallery img.show {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      footer {
+        background: #222;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <div class="nav" role="navigation" aria-label="Main">
+      <div class="brand">
+        <h3>Agarwal Palace</h3>
+      </div>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open menu"
+        aria-expanded="false"
+        type="button"
+      >
+        MENU
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" id="navBookBtn" type="button">Book</button>
+      </div>
+    </div>
+
+    <!-- HERO SLIDER -->
+    <header>
+      <div
+        class="slide active"
+        style="
+          background-image: url(&quot;https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290816.jpg?k=5f812e1551354d56f7f00d9b825e05404e43bdaf287d8a20b81bcfc3f5b66d58&quot;);
+        "
+      ></div>
+      <div
+        class="slide"
+        style="
+          background-image: url(&quot;https://cf.bstatic.com/xdata/images/hotel/max1024x768/681960371.jpg?k=d3fa8355766e09f0c52223c42b9318546e990919f454239c619d0187cbfcecba&quot;);
+        "
+      ></div>
+      <div
+        class="slide"
+        style="
+          background-image: url(&quot;https://cf.bstatic.com/xdata/images/hotel/max1024x768/668564049.jpg?k=8af17059d4a932e6ae83e0fed3e71b2b4a3c98a1fefd336d25a2b77361c9127e&quot;);
+        "
+      ></div>
+      <div class="overlay"></div>
+      <div class="hero">
+        <h1>Agarwal Palace</h1>
+        <p class="subtle">Comfort Stay Near Taj Mahal</p>
+        <p>🔥 Flat 20% OFF Today</p>
+        <div class="form-actions" style="margin-top: 14px">
+          <button class="btn" id="heroBookBtn" type="button">
+            Check Availability
+          </button>
+          <a href="https://wa.me/919548490154" target="_blank" rel="noreferrer"
+            ><button class="btn btn-secondary" type="button">
+              Book on WhatsApp
+            </button></a
+          >
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about-grid">
+        <img
+          src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1200"
+          alt="Hotel lobby and guest seating"
+        />
+        <div>
+          <p>
+            Located near Agra Cantt Railway Station, Agarwal Palace offers a
+            comfortable stay with warm hospitality, free WiFi, and great
+            service.
+          </p>
+          <div class="about-list">
+            <div>Near Agra Cantt Railway Station</div>
+            <div>Free WiFi and parking</div>
+            <div>Restaurant and 24x7 support</div>
+            <div>Good rooms for couples and families</div>
+          </div>
+          <p class="subtle" style="margin-top: 14px">
+            Want the best deal? Use the availability form below—our team will
+            confirm quickly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms">
+      <h2>Our Rooms</h2>
+      <div class="rooms">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1591088398332-8a7791972843?q=80&w=1200"
+            alt="Deluxe room"
+          />
+          <div style="padding: 14px 14px 18px">
+            <h3>Deluxe Room</h3>
+            <p>₹1200 / night</p>
+            <p class="subtle" style="margin-top: 10px">
+              King bed, work desk, attached bath.
+            </p>
+            <button class="btn book-cta" data-room="Deluxe Room" type="button">
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=1200"
+            alt="Standard room"
+          />
+          <div style="padding: 14px 14px 18px">
+            <h3>Standard Room</h3>
+            <p>₹800 / night</p>
+            <p class="subtle" style="margin-top: 10px">
+              Comfortable stay, wardrobe, clean washroom.
+            </p>
+            <button
+              class="btn book-cta"
+              data-room="Standard Room"
+              type="button"
+            >
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200"
+            alt="Family suite"
+          />
+          <div style="padding: 14px 14px 18px">
+            <h3>Family Suite</h3>
+            <p>₹1600 / night</p>
+            <p class="subtle" style="margin-top: 10px">
+              Spacious for 3-4, seating area, premium linen.
+            </p>
+            <button class="btn book-cta" data-room="Family Suite" type="button">
+              Book Now
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=1200"
+            alt="Executive suite"
+          />
+          <div style="padding: 14px 14px 18px">
+            <h3>Executive Suite</h3>
+            <p>₹2200 / night</p>
+            <p class="subtle" style="margin-top: 10px">
+              Luxury stay, lounge setup, extra comfort.
+            </p>
+            <button
+              class="btn book-cta"
+              data-room="Executive Suite"
+              type="button"
+            >
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="book">
+      <h2>Check Availability</h2>
+      <p
+        class="subtle"
+        style="margin: -10px auto 20px; max-width: 900px; text-align: center"
+      >
+        Fill your details and we will confirm your best room availability via
+        WhatsApp.
+      </p>
+      <div class="form-card">
+        <form id="bookingForm">
+          <div class="form-grid">
+            <div>
+              <label for="bName">Your Name</label>
+              <input
+                id="bName"
+                name="name"
+                type="text"
+                required
+                placeholder="Enter your name"
+              />
+            </div>
+            <div>
+              <label for="bPhone">Phone Number</label>
+              <input
+                id="bPhone"
+                name="phone"
+                type="tel"
+                required
+                inputmode="tel"
+                placeholder="10-digit number"
+              />
+            </div>
+            <div>
+              <label for="bRoom">Room Type</label>
+              <select id="bRoom" name="room" required>
+                <option value="Deluxe Room">Deluxe Room</option>
+                <option value="Standard Room">Standard Room</option>
+                <option value="Family Suite">Family Suite</option>
+                <option value="Executive Suite">Executive Suite</option>
+              </select>
+            </div>
+            <div>
+              <label for="bCheckIn">Check-in</label>
+              <input id="bCheckIn" name="checkin" type="date" required />
+            </div>
+            <div>
+              <label for="bCheckOut">Check-out</label>
+              <input id="bCheckOut" name="checkout" type="date" required />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label for="bMsg">Message (optional)</label>
+              <textarea
+                id="bMsg"
+                name="message"
+                placeholder="Any special requests, late arrival, etc."
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Request</button>
+            <button class="btn btn-secondary" type="button" id="resetBtn">
+              Reset
+            </button>
+          </div>
+          <p id="bookingStatus" class="subtle" style="margin-top: 12px"></p>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <h2>Amenities</h2>
+      <div class="amenities">
+        <div>Free WiFi</div>
+        <div>Parking</div>
+        <div>Restaurant</div>
+        <div>24x7 Service</div>
+        <div>Hot Water</div>
+        <div>Power Backup</div>
+        <div>Housekeeping</div>
+        <div>Travel Assistance</div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290816.jpg?k=5f812e1551354d56f7f00d9b825e05404e43bdaf287d8a20b81bcfc3f5b66d58" alt="Exterior facade of Agarwal Palace" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/681960371.jpg?k=d3fa8355766e09f0c52223c42b9318546e990919f454239c619d0187cbfcecba" alt="Hotel entrance and driveway" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/668564049.jpg?k=8af17059d4a932e6ae83e0fed3e71b2b4a3c98a1fefd336d25a2b77361c9127e" alt="Hotel lobby with seating area" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832289919.jpg?k=e44cb4288f0afc6394b6d5b7a3ddec7d705205eab4830b5d21416700b0baea42" alt="Deluxe room with king bed" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/842413552.jpg?k=46ba5245f29aa54b005f6fcc5bd78a4f6b157fccc2754e9c4f872749c6871206" alt="Family suite with seating area" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290664.jpg?k=fd6d751e9c0b8984bf0fd0f9e7c8b62eb1ff7e3abc49cd767a72a2fa6a305ec9" alt="Dining area and restaurant setup" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832290022.jpg?k=a7943cc2ee734194ee5355911a3badd20158258cadf103de9a2b51b5839b8a8e" alt="Bathroom with modern fittings" loading="lazy" />
+        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/832289650.jpg?k=2e9cf7b841acef84699541973603626e778c5dcaeed3e347b6da7db734284783" alt="Exterior view daytime" loading="lazy" />
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2>What Guests Say</h2>
+      <div class="testimonials">
+        <div class="t-card">
+          <div class="t-meta">
+            <div class="avatar">R</div>
+            <div>Rahul, Delhi</div>
+          </div>
+          <p>Super clean rooms and friendly staff. Very close to Agra Cantt.</p>
+        </div>
+        <div class="t-card">
+          <div class="t-meta">
+            <div class="avatar">S</div>
+            <div>Sheetal, Jaipur</div>
+          </div>
+          <p>
+            Comfortable stay with good food and fast WiFi. We’ll book again.
+          </p>
+        </div>
+        <div class="t-card">
+          <div class="t-meta">
+            <div class="avatar">A</div>
+            <div>Ankit, Noida</div>
+          </div>
+          <p>
+            Quick response on WhatsApp and smooth check-in. Great value for
+            money.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>How do I book a room?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            Use the “Check Availability” form or tap “Book Now” on any room
+            card.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is WiFi available for guests?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            Yes, free WiFi is available in the rooms.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is parking available?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            Yes, parking is available for guests.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What are typical check-in and check-out times?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            Check-in: 12:00 PM onwards. Check-out: 11:00 AM. Timing may vary
+            based on occupancy.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Do you arrange airport pickup?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            We can help with travel assistance on request (availability depends
+            on timing).
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What is the cancellation policy?</summary>
+          <p class="subtle" style="margin-top: 8px">
+            Cancellation depends on booking confirmation and timing. Send your
+            request using the form and we will guide you.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="subtle">
+        Call or WhatsApp us for quick support and room availability.
+      </p>
+      <p>Call: +91 9548490154</p>
+      <p>Location: Agra Cantt, Agra</p>
+
+      <div class="form-card" style="margin-top: 18px">
+        <form id="contactForm">
+          <div class="form-grid">
+            <div>
+              <label for="cName">Your Name</label>
+              <input
+                id="cName"
+                name="name"
+                type="text"
+                required
+                placeholder="Enter your name"
+              />
+            </div>
+            <div>
+              <label for="cPhone">Phone Number</label>
+              <input
+                id="cPhone"
+                name="phone"
+                type="tel"
+                required
+                inputmode="tel"
+                placeholder="10-digit number"
+              />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label for="cMsg">Message</label>
+              <textarea
+                id="cMsg"
+                name="message"
+                placeholder="Tell us your requirement (dates, room type, etc.)"
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <button
+              class="btn btn-secondary"
+              type="button"
+              id="contactResetBtn"
+            >
+              Reset
+            </button>
+          </div>
+          <p id="contactStatus" class="subtle" style="margin-top: 12px"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Agarwal Palace. All Rights Reserved.</p>
+      <p class="subtle" style="margin-top: 10px">
+        Agra Cantt, Agra | Call: +91 9548490154
+      </p>
+      <p style="margin-top: 10px">
+        <a
+          href="#rooms"
+          style="color: #fff; text-decoration: none; margin: 0 8px"
+          >Rooms</a
+        >
+        <a
+          href="#gallery"
+          style="color: #fff; text-decoration: none; margin: 0 8px"
+          >Gallery</a
+        >
+        <a
+          href="https://wa.me/919548490154"
+          target="_blank"
+          rel="noreferrer"
+          style="color: #fff; text-decoration: none; margin: 0 8px"
+          >WhatsApp</a
+        >
+      </p>
+    </footer>
+
+    <script>
+      const WHATSAPP_NUMBER = "919548490154";
+      const WHATSAPP_BASE = `https://wa.me/${WHATSAPP_NUMBER}`;
+
+      const prefersReducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      function scrollToEl(el) {
+        if (!el) return;
+        el.scrollIntoView({
+          behavior: prefersReducedMotion ? "auto" : "smooth",
+        });
+      }
+
+      // MOBILE NAV TOGGLE
+      const menuBtn = document.getElementById("menuBtn");
+      const navLinks = document.getElementById("navLinks");
+      if (menuBtn && navLinks) {
+        menuBtn.addEventListener("click", () => {
+          const isOpen = navLinks.classList.toggle("open");
+          menuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        navLinks.querySelectorAll("a").forEach((a) => {
+          a.addEventListener("click", () => {
+            navLinks.classList.remove("open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // ROOM CTA -> SET ROOM + OPEN BOOKING FORM
+      const bookingSection = document.getElementById("book");
+      const bookingForm = document.getElementById("bookingForm");
+      const bookingStatus = document.getElementById("bookingStatus");
+      const bRoom = document.getElementById("bRoom");
+      const bName = document.getElementById("bName");
+
+      function openBooking(roomName) {
+        if (bRoom && roomName) bRoom.value = roomName;
+        scrollToEl(bookingSection);
+        if (bName) setTimeout(() => bName.focus(), 300);
+      }
+
+      document.querySelectorAll(".book-cta").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const roomName = btn.getAttribute("data-room");
+          openBooking(roomName);
+        });
+      });
+
+      const heroBookBtn = document.getElementById("heroBookBtn");
+      const navBookBtn = document.getElementById("navBookBtn");
+      heroBookBtn?.addEventListener("click", () => openBooking());
+      navBookBtn?.addEventListener("click", () => openBooking());
+
+      // BOOKING FORM -> WHATSAPP PREFILLED MESSAGE
+      function formatDate(d) {
+        try {
+          const dt = new Date(d);
+          if (Number.isNaN(dt.getTime())) return d;
+          return dt.toISOString().slice(0, 10);
+        } catch {
+          return d;
+        }
+      }
+
+      bookingForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!bookingStatus) return;
+
+        const name = document.getElementById("bName")?.value?.trim();
+        const phone = document.getElementById("bPhone")?.value?.trim();
+        const room = document.getElementById("bRoom")?.value;
+        const checkin = document.getElementById("bCheckIn")?.value;
+        const checkout = document.getElementById("bCheckOut")?.value;
+        const message = document.getElementById("bMsg")?.value?.trim();
+
+        if (!name || !phone || !room || !checkin || !checkout) {
+          bookingStatus.style.color = "#d64545";
+          bookingStatus.textContent = "Please fill in all required fields.";
+          return;
+        }
+
+        const checkinDate = new Date(checkin);
+        const checkoutDate = new Date(checkout);
+        if (
+          !Number.isNaN(checkinDate.getTime()) &&
+          !Number.isNaN(checkoutDate.getTime())
+        ) {
+          if (checkoutDate <= checkinDate) {
+            bookingStatus.style.color = "#d64545";
+            bookingStatus.textContent =
+              "Check-out date must be after check-in date.";
+            return;
+          }
+        }
+
+        const waText = [
+          "Hello Agarwal Palace!",
+          "",
+          `Booking request: ${room}`,
+          `Name: ${name}`,
+          `Phone: ${phone}`,
+          `Check-in: ${formatDate(checkin)}`,
+          `Check-out: ${formatDate(checkout)}`,
+          message ? `Message: ${message}` : null,
+          "",
+          "Please confirm availability and best price.",
+        ]
+          .filter(Boolean)
+          .join("\n");
+
+        const waUrl = `${WHATSAPP_BASE}?text=${encodeURIComponent(waText)}`;
+        bookingStatus.style.color = "#1f7a3a";
+        bookingStatus.textContent = "Opening WhatsApp with your request...";
+
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+
+      const resetBtn = document.getElementById("resetBtn");
+      resetBtn?.addEventListener("click", () => {
+        bookingForm?.reset();
+        if (bookingStatus) bookingStatus.textContent = "";
+      });
+
+      // CONTACT FORM -> WHATSAPP PREFILLED MESSAGE
+      const contactForm = document.getElementById("contactForm");
+      const contactStatus = document.getElementById("contactStatus");
+      contactForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!contactStatus) return;
+
+        const name = document.getElementById("cName")?.value?.trim();
+        const phone = document.getElementById("cPhone")?.value?.trim();
+        const message = document.getElementById("cMsg")?.value?.trim();
+
+        if (!name || !phone || !message) {
+          contactStatus.style.color = "#d64545";
+          contactStatus.textContent = "Please fill name, phone, and message.";
+          return;
+        }
+
+        const waText = [
+          "Hello Agarwal Palace!",
+          "",
+          "New contact message:",
+          `Name: ${name}`,
+          `Phone: ${phone}`,
+          `Message: ${message}`,
+          "",
+          "Please reply at your earliest convenience.",
+        ].join("\n");
+
+        const waUrl = `${WHATSAPP_BASE}?text=${encodeURIComponent(waText)}`;
+        contactStatus.style.color = "#1f7a3a";
+        contactStatus.textContent = "Opening WhatsApp...";
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+
+      const contactResetBtn = document.getElementById("contactResetBtn");
+      contactResetBtn?.addEventListener("click", () => {
+        contactForm?.reset();
+        if (contactStatus) contactStatus.textContent = "";
+      });
+
+      // SLIDER (only when motion is allowed)
+      const slides = document.querySelectorAll(".slide");
+      if (slides.length > 1 && !prefersReducedMotion) {
+        let index = 0;
+        setInterval(() => {
+          slides[index].classList.remove("active");
+          index = (index + 1) % slides.length;
+          slides[index].classList.add("active");
+        }, 3000);
+      }
+
+      // SCROLL ANIMATION
+      const cards = document.querySelectorAll(".card");
+      const imgs = document.querySelectorAll(".gallery img");
+
+      function runReveal() {
+        const threshold = window.innerHeight - 50;
+        cards.forEach((c) => {
+          if (
+            prefersReducedMotion ||
+            c.getBoundingClientRect().top < threshold
+          ) {
+            c.classList.add("show");
+          }
+        });
+        imgs.forEach((i) => {
+          if (
+            prefersReducedMotion ||
+            i.getBoundingClientRect().top < threshold
+          ) {
+            i.classList.add("show");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", runReveal, { passive: true });
+      runReveal();
+    </script>
+  </body>
+</html>
